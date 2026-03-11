@@ -39,7 +39,7 @@ Open your browser at: **http://localhost:3000**
 
 ## 🔑 Getting your API keys
 
-### Anthropic API Key
+### Anthropic API Key (need to pay $5 to get extra credits)
 1. Go to https://console.anthropic.com/
 2. Click "API Keys" → "Create Key"
 3. Copy the key (starts with `sk-ant-`)
